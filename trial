@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiff | Portfolio</title>
+  <meta name="description" content="Tiff's portfolio: handcrafts, educational farm events, garden, birds, and traveling." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#e8f8ef;  /* soft green */
+      --bg2:#f0faff;  /* soft blue-white gradient */
+      --card:#ffffffcc;
+      --text:#2f3e46;
+      --muted:#6b7b80;
+      --accent:#8fd3c0;
+      --accent2:#a3c4f3;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(160deg,var(--bg1),var(--bg2));
+      color:var(--text);
+      line-height:1.7;
+    }
+
+    header{
+      position:sticky;top:0;
+      background:rgba(255,255,255,0.8);
+      backdrop-filter:blur(10px);
+      border-bottom:1px solid #d8e8e1;
+      padding:10px 0;
+    }
+    .nav{max-width:1000px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:0 20px;}
+    .logo{font-weight:600;color:var(--text)}
+    nav a{text-decoration:none;color:var(--muted);margin:0 10px;transition:color .3s}
+    nav a:hover{color:var(--accent)}
+
+    .container{max-width:1000px;margin:auto;padding:30px 20px;}
+
+    section{margin:60px 0;}
+    h1,h2{font-weight:600;}
+    h1{font-size:2.4em;color:var(--text);}
+    h2{font-size:1.8em;margin-bottom:8px;color:var(--text)}
+    .tagline{color:var(--muted);margin-bottom:20px;}
+
+    .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+    .tile{background:var(--card);border-radius:16px;box-shadow:0 4px 14px rgba(0,0,0,0.08);overflow:hidden;transition:transform .3s,box-shadow .3s;}
+    .tile:hover{transform:translateY(-5px);box-shadow:0 8px 20px rgba(0,0,0,0.1);}
+    .tile img{width:100%;height:200px;object-fit:cover;}
+    .tile .txt{padding:14px 18px;}
+    .tile h3{margin:0 0 6px;color:var(--text)}
+    .tile p{margin:0;color:var(--muted)}
+
+    footer{text-align:center;color:var(--muted);padding:20px 0;border-top:1px solid #d8e8e1;margin-top:60px;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="logo">Tiff</div>
+      <nav>
+        <a href="#handcraft">Handcraft</a>
+        <a href="#farm">Farm</a>
+        <a href="#garden">Garden</a>
+        <a href="#birds">Birds</a>
+        <a href="#travel">Travel</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Threads of Connection</h1>
+      <p class="tagline">Handcraft • Educational Farm • Garden • Birds • Travel</p>
+      <p>This website brings together my creative and environmental projects in a peaceful way — from handmade gifts to gardens that bloom with life. Every photo and paragraph is a moment of reflection, connection, and quiet discovery.</p>
+    </section>
+
+    <section id="handcraft">
+      <h2>Handcraft</h2>
+      <p class="tagline">Soft yarns, small gifts, and patient making.</p>
+      <div class="grid">
+        <div class="tile"><img src="assets/handcraft/01.jpg"><div class="txt"><h3>Grey Magpie Crochet</h3><p>Designing soft birds that remind me of nature’s calm and detail.</p></div></div>
+        <div class="tile"><img src="assets/handcraft/02.jpg"><div class="txt"><h3>Knitted Gifts</h3><p>Each stitch carries a thought for the friend it’s made for.</p></div></div>
+      </div>
+    </section>
+
+    <section id="farm">
+      <h2>Educational Farm Events</h2>
+      <p class="tagline">Learning with soil, worms, and shared laughter.</p>
+      <div class="grid">
+        <div class="tile"><img src="assets/farm/01.jpg"><div class="txt"><h3>Vermicomposting</h3><p>Transforming food waste into living soil with earthworms and care.</p></div></div>
+        <div class="tile"><img src="assets/farm/02.jpg"><div class="txt"><h3>Service Day</h3><p>Helping younger students connect with the earth through fun workshops.</p></div></div>
+      </div>
+    </section>
+
+    <section id="garden">
+      <h2>Garden</h2>
+      <p class="tagline">Small rooftop, big ecosystem.</p>
+      <div class="grid">
+        <div class="tile"><img src="assets/garden/01.jpg"><div class="txt"><h3>Pollinator Beds</h3><p>Planting flowers that invite butterflies and bees.</p></div></div>
+        <div class="tile"><img src="assets/garden/02.jpg"><div class="txt"><h3>Compost Circle</h3><p>Closing loops: what was once waste feeds new growth.</p></div></div>
+      </div>
+    </section>
+
+    <section id="birds">
+      <h2>Birds</h2>
+      <p class="tagline">Quiet mornings, small wings, and patient observation.</p>
+      <div class="grid">
+        <div class="tile"><img src="assets/birds/01.jpg"><div class="txt"><h3>Black-faced Spoonbill</h3><p>A rare encounter that reminds me to keep protecting biodiversity.</p></div></div>
+        <div class="tile"><img src="assets/birds/02.jpg"><div class="txt"><h3>Bird Rescue</h3><p>Learning that care can be both scientific and gentle.</p></div></div>
+      </div>
+    </section>
+
+    <section id="travel">
+      <h2>Travel</h2>
+      <p class="tagline">Curiosity, reflection, and quiet discovery.</p>
+      <div class="grid">
+        <div class="tile"><img src="assets/travel/01.jpg"><div class="txt"><h3>Forest Paths</h3><p>Each walk brings a new lesson about patience and wonder.</p></div></div>
+        <div class="tile"><img src="assets/travel/02.jpg"><div class="txt"><h3>Local Markets</h3><p>Understanding culture through small, shared details.</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Tiff — Built with calm and care</p>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
